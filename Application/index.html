@@ -1,0 +1,68 @@
+✅ HTML
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Todo Application</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h2>Todo Application</h2>
+
+    <div class="form">
+      <input type="text" placeholder="Todo Title">
+      <input type="text" placeholder="Description">
+      <button class="create-btn">Create Todo</button>
+    </div>
+    <p class="error">Please enter todo title</p>
+
+    <table>
+      <thead>
+        <tr>
+          <th><input type="checkbox"></th>
+          <th>Name</th>
+          <th>Description</th>
+           <th>Status</th>
+          <th>Action</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><input type="checkbox"></td>
+          <td>TodoList 1</td>
+          <td>This is first todo</td>
+          <td><span class="status completed">Completed</span></td>
+          <td>
+            <button class="edit">Edit</button>
+            <button class="delete">Delete</button>
+          </td>
+        </tr>
+        <tr>
+          <td><input type="checkbox"></td>
+          <td>TodoList 2</td>
+          <td>This is second todo</td>
+          <td><span class="status completed">Completed</span></td>
+          <td>
+            <button class="edit">Edit</button>
+            <button class="delete">Delete</button>
+          </td>
+        </tr>
+        <tr>
+          <td><input type="checkbox"></td>
+          <td>TodoList 3</td>
+          <td>This is third todo</td>
+          <td><span class="status completed">Completed</span></td>
+          <td>
+            <button class="edit">Edit</button>
+            <button class="delete">Delete</button>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</body>
+</html>
+
+
